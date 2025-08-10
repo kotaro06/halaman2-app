@@ -1,0 +1,10 @@
+src/app/
+    ├── dashboard/
+    │   ├── page.tsx
+    │   └── layout.tsx
+    ├── produk/
+    │   └── page.tsx  
+    ├── penjualan/
+    │   └── page.tsx  
+    ├── layout.tsx       
+    └── page.tsx  
